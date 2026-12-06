@@ -41,6 +41,7 @@ function App() {
           <Route element={<ProtectedRoute />}>
             <Route path="/workspace-setup" element={<WorkspaceSetup />} />
             <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/tickets" element={<Tickets />} />
             <Route
               path="/my-tickets/:ticketId"
               element={<CustomerTicketDetails />}
