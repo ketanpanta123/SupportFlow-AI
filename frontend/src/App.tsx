@@ -49,7 +49,6 @@ function App() {
 
             {/* Staff-only routes */}
             <Route element={<ProtectedRoute allowedRoles={STAFF_ROLES} />}>
-              <Route path="/tickets" element={<Tickets />} />
               <Route path="/tickets/:ticketId" element={<TicketDetails />} />
               <Route path="/team" element={<Team />} />
               <Route path="/customers" element={<Customers />} />
