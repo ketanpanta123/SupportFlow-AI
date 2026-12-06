@@ -1,0 +1,62 @@
+;
+; Archive created at 2026-12-06 13:13:50
+;     dbname: supportflow_db
+;     TOC Entries: 52
+;     Compression: gzip
+;     Dump Version: 1.16-0
+;     Format: CUSTOM
+;     Integer: 4 bytes
+;     Offset: 8 bytes
+;     Dumped from database version: 18.6
+;     Dumped by pg_dump version: 18.6
+;
+;
+; Selected TOC Entries:
+;
+5097; 0 0 ACL - SCHEMA public pg_database_owner
+224; 1259 32866 TABLE public ai_analysis supportflow_user
+219; 1259 32775 TABLE public alembic_version supportflow_user
+225; 1259 32885 TABLE public comments supportflow_user
+222; 1259 32807 TABLE public memberships supportflow_user
+220; 1259 32781 TABLE public organizations supportflow_user
+226; 1259 32911 TABLE public ticket_history supportflow_user
+223; 1259 32830 TABLE public tickets supportflow_user
+221; 1259 32792 TABLE public users supportflow_user
+5087; 0 32866 TABLE DATA public ai_analysis supportflow_user
+; 0 32775 TABLE DATA public alembic_version supportflow_user
+5088; 0 32885 TABLE DATA public comments supportflow_user
+5085; 0 32807 TABLE DATA public memberships supportflow_user
+5083; 0 32781 TABLE DATA public organizations supportflow_user
+5089; 0 32911 TABLE DATA public ticket_history supportflow_user
+5086; 0 32830 TABLE DATA public tickets supportflow_user
+5084; 0 32792 TABLE DATA public users supportflow_user
+4913; 2606 32878 CONSTRAINT public ai_analysis ai_analysis_pkey supportflow_user
+4896; 2606 32780 CONSTRAINT public alembic_version alembic_version_pkc supportflow_user
+4918; 2606 32898 CONSTRAINT public comments comments_pkey supportflow_user
+4904; 2606 32817 CONSTRAINT public memberships memberships_pkey supportflow_user
+4899; 2606 32790 CONSTRAINT public organizations organizations_pkey supportflow_user
+4924; 2606 32922 CONSTRAINT public ticket_history ticket_history_pkey supportflow_user
+4911; 2606 32847 CONSTRAINT public tickets tickets_pkey supportflow_user
+4916; 2606 32941 CONSTRAINT public ai_analysis uq_ai_analysis_ticket supportflow_user
+4906; 2606 32819 CONSTRAINT public memberships uq_user_organization supportflow_user
+4902; 2606 32805 CONSTRAINT public users users_pkey supportflow_user
+4914; 1259 32884 INDEX public ix_ai_analysis_ticket_id supportflow_user
+4919; 1259 32909 INDEX public ix_comments_author_id supportflow_user
+4920; 1259 32910 INDEX public ix_comments_ticket_id supportflow_user
+4897; 1259 32791 INDEX public ix_organizations_slug supportflow_user
+4921; 1259 32933 INDEX public ix_ticket_history_actor_id supportflow_user
+4922; 1259 32934 INDEX public ix_ticket_history_ticket_id supportflow_user
+4907; 1259 32863 INDEX public ix_tickets_assigned_to supportflow_user
+4908; 1259 32864 INDEX public ix_tickets_created_by supportflow_user
+4909; 1259 32865 INDEX public ix_tickets_organization_id supportflow_user
+4900; 1259 32806 INDEX public ix_users_email supportflow_user
+4930; 2606 32879 FK CONSTRAINT public ai_analysis ai_analysis_ticket_id_fkey supportflow_user
+4931; 2606 32899 FK CONSTRAINT public comments comments_author_id_fkey supportflow_user
+4932; 2606 32904 FK CONSTRAINT public comments comments_ticket_id_fkey supportflow_user
+4925; 2606 32820 FK CONSTRAINT public memberships memberships_organization_id_fkey supportflow_user
+4926; 2606 32825 FK CONSTRAINT public memberships memberships_user_id_fkey supportflow_user
+4933; 2606 32923 FK CONSTRAINT public ticket_history ticket_history_actor_id_fkey supportflow_user
+4934; 2606 32928 FK CONSTRAINT public ticket_history ticket_history_ticket_id_fkey supportflow_user
+4927; 2606 32848 FK CONSTRAINT public tickets tickets_assigned_to_fkey supportflow_user
+4928; 2606 32853 FK CONSTRAINT public tickets tickets_created_by_fkey supportflow_user
+4929; 2606 32858 FK CONSTRAINT public tickets tickets_organization_id_fkey supportflow_user
